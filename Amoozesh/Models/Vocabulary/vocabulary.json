@@ -149,7 +149,6 @@
         "answers": ["دوچرخه", "من", "موتر"],
         "correctAnswer": "موتر"
     },
-    
     {
         "question": "Library",
         "answers": ["میز", "کتابخانه", "چوکی"],
@@ -256,11 +255,6 @@
         "correctAnswer": "قهوه"
     },
     {
-        "question": "Phone",
-        "answers": ["تلفن", "تلویزیون", "کامپیوتر"],
-        "correctAnswer": "تلفن"
-    },
-    {
         "question": "Car",
         "answers": ["ماشین", "موتورسیکلت", "دوچرخه"],
         "correctAnswer": "ماشین"
@@ -316,11 +310,6 @@
         "correctAnswer": "مدرسه"
     },
     {
-        "question": "Music",
-        "answers": ["موسیقی", "فیلم", "نقاشی"],
-        "correctAnswer": "موسیقی"
-    },
-    {
         "question": "Sleep",
         "answers": ["خواب", "خوابیدن", "بیدار شدن"],
         "correctAnswer": "خواب"
@@ -329,26 +318,6 @@
         "question": "Health",
         "answers": ["سلامتی", "بیماری", "دارو"],
         "correctAnswer": "سلامتی"
-    },
-    {
-        "question": "Money",
-        "answers": ["پول", "نقدینگی", "ارز"],
-        "correctAnswer": "پول"
-    },
-    {
-        "question": "Time",
-        "answers": ["زمان", "وقت", "ساعت"],
-        "correctAnswer": "زمان"
-    },
-    {
-        "question": "Family",
-        "answers": ["خانواده", "والدین", "نسل"],
-        "correctAnswer": "خانواده"
-    },
-    {
-        "question": "Love",
-        "answers": ["عشق", "دلبستگی", "محبت"],
-        "correctAnswer": "عشق"
     },
     {
         "question": "Clock",
@@ -436,19 +405,9 @@
         "correctAnswer": "کره زمین"
     },
     {
-        "question": "Chair",
-        "answers": ["چوکی", "میز", "تخت"],
-        "correctAnswer": "چوکی"
-    },
-    {
         "question": "River",
         "answers": ["دریا", "جنگل", "رودخانه"],
         "correctAnswer": "رودخانه"
-    },
-    {
-        "question": "Fire",
-        "answers": ["آتش", "آب", "باد"],
-        "correctAnswer": "آتش"
     },
     {
         "question": "Star",
@@ -456,34 +415,9 @@
         "correctAnswer": "ستاره"
     },
     {
-        "question": "Mountain",
-        "answers": ["دشت", "کوه", "دریا"],
-        "correctAnswer": "کوه"
-    },
-    {
         "question": "Milk",
         "answers": ["شیر", "شکلات", "نان"],
         "correctAnswer": "شیر"
-    },
-    {
-        "question": "Moon",
-        "answers": ["خورشید", "ماه", "ستاره"],
-        "correctAnswer": "ماه"
-    },
-    {
-        "question": "Dog",
-        "answers": ["پشک", "موش", "سگ"],
-        "correctAnswer": "سگ"
-    },
-    {
-        "question": "Shoe",
-        "answers": ["کفش", "کلاه", "پیراهن"],
-        "correctAnswer": "کفش"
-    },
-    {
-        "question": "Rainbow",
-        "answers": ["ابر", "باد", "رنگین کمان"],
-        "correctAnswer": "رنگین کمان"
     },
     {
         "question": "Flower",
@@ -696,11 +630,6 @@
         "correctAnswer": "با تحمل"
     },
     {
-        "question": "Humble",
-        "answers": ["مغرور", "فروتن", "خودبین"],
-        "correctAnswer": "فروتن"
-    },
-    {
         "question": "Optimistic",
         "answers": ["تاریک‌نگر", "با امید", "بی‌امید"],
         "correctAnswer": "با امید"
@@ -769,11 +698,6 @@
         "question": "Skeptical",
         "answers": ["معتقد", "شکاک", "قاطع"],
         "correctAnswer": "شکاک"
-    },
-    {
-        "question": "Resilient",
-        "answers": ["بی عیب", "مقاوم", "حساب شده"],
-        "correctAnswer": "مقاوم"
     },
     {
         "question": "Inquisitive",
@@ -864,76 +788,6 @@
         "question": "Ingenious",
         "answers": ["بی‌فکر", "باهوش", "کم‌خرد"],
         "correctAnswer": "باهوش"
-    },
-    {
-        "question": "Ubiquitous",
-        "answers": ["نادر", "فراگیر", "خودخواه"],
-        "correctAnswer": "فراگیر"
-    },
-    {
-        "question": "Mundane",
-        "answers": ["پیچیده", "متداول", "عالی"],
-        "correctAnswer": "متداول"
-    },
-    {
-        "question": "Exemplary",
-        "answers": ["غیرمعمولی", "معیاری", "عادی"],
-        "correctAnswer": "معیاری"
-    },
-    {
-        "question": "Indispensable",
-        "answers": ["تجدیدنظرناپذیر", "ضروری", "فراموش شده"],
-        "correctAnswer": "ضروری"
-    },
-    {
-        "question": "Nuanced",
-        "answers": ["ساده", "پیچیده", "سطحی"],
-        "correctAnswer": "پیچیده"
-    },
-    {
-        "question": "Immaculate",
-        "answers": ["بد", "تمیز", "بی‌نقص"],
-        "correctAnswer": "بی‌نقص"
-    },
-    {
-        "question": "Intransigent",
-        "answers": ["انعطاف‌ناپذیر", "شاداب", "همراه"],
-        "correctAnswer": "انعطاف‌ناپذیر"
-    },
-    {
-        "question": "Infallible",
-        "answers": ["خطاکار", "نادرست", "بی‌نقص"],
-        "correctAnswer": "بی‌نقص"
-    },
-    {
-        "question": "Resolute",
-        "answers": ["تردیدکننده", "قاطع", "مطمئن"],
-        "correctAnswer": "قاطع"
-    },
-    {
-        "question": "Inept",
-        "answers": ["خوب", "ناتوان", "کارآمد"],
-        "correctAnswer": "ناتوان"
-    },
-    {
-        "question": "Intrusive",
-        "answers": ["فراری", "مزاحم", "هدایت‌کننده"],
-        "correctAnswer": "مزاحم"
-    },
-    {
-        "question": "Proficient",
-        "answers": ["بی‌تجربه", "ماهر", "ناشیانه"],
-        "correctAnswer": "ماهر"
-    },
-    {
-        "question": "Elusive",
-        "answers": ["آشکار", "دلسرد", "دشوار یابد"],
-        "correctAnswer": "دشوار یابد"
-    },
-    {
-        "question": "Indomitable",
-        "answers": ["ضعیف", "غیرقابل مقاومت", "محکم"],
-        "correctAnswer": "غیرقابل مقاومت"
     },
     {
         "question": "Ubiquitous",

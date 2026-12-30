@@ -780,7 +780,7 @@
                                                             <color key="baseForegroundColor" systemColor="systemGreenColor"/>
                                                         </buttonConfiguration>
                                                         <connections>
-                                                            <action selector="resetButton:" destination="1ag-IZ-sLD" eventType="touchUpInside" id="aRa-QJ-tok"/>
+                                                            <action selector="resetButtonPressed:" destination="1ag-IZ-sLD" eventType="touchUpInside" id="aRa-QJ-tok"/>
                                                         </connections>
                                                     </button>
                                                 </subviews>
