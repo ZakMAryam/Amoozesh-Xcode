@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9BA100012F00000100000001 /* QuizBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA100022F00000100000001 /* QuizBrain.swift */; };
+		9BA100032F00000100000001 /* QuizViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA100042F00000100000001 /* QuizViewController.swift */; };
 		9B0BCB9A2A30F5F200248BB2 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B0BCB992A30F5F200248BB2 /* HomeViewController.swift */; };
 		9B0BCBA62A314C3A00248BB2 /* GrammarQuestionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B0BCBA52A314C3A00248BB2 /* GrammarQuestionsViewController.swift */; };
-		9B0BCBAA2A314F9B00248BB2 /* GrammarQuizBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B0BCBA92A314F9B00248BB2 /* GrammarQuizBrain.swift */; };
 		9B3ECE902A38FAD80014D9FE /* VocabQuesionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B3ECE8F2A38FAD80014D9FE /* VocabQuesionViewController.swift */; };
-		9B3ECE942A38FCB80014D9FE /* VocabularyQuizBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B3ECE932A38FCB80014D9FE /* VocabularyQuizBrain.swift */; };
 		9B4B32B52A2D22AC005FEDD4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4B32B42A2D22AC005FEDD4 /* AppDelegate.swift */; };
 		9B4B32B72A2D22AC005FEDD4 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4B32B62A2D22AC005FEDD4 /* SceneDelegate.swift */; };
 		9B4B32BC2A2D22AC005FEDD4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9B4B32BA2A2D22AC005FEDD4 /* Main.storyboard */; };
@@ -23,7 +23,6 @@
 		9B51B42E2A43AAC300076E6E /* ContactUsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B51B42D2A43AAC300076E6E /* ContactUsViewController.swift */; };
 		9B51B4302A43AC3400076E6E /* PrivacyPolicyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B51B42F2A43AC3400076E6E /* PrivacyPolicyViewController.swift */; };
 		9B5652762A3FE24100C6D731 /* CommunicationQuestionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B5652752A3FE24100C6D731 /* CommunicationQuestionViewController.swift */; };
-		9B5652782A3FE45300C6D731 /* CommunicationQuizBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B5652772A3FE45300C6D731 /* CommunicationQuizBrain.swift */; };
 		9B56527A2A3FE6C500C6D731 /* communication.json in Resources */ = {isa = PBXBuildFile; fileRef = 9B5652792A3FE6C500C6D731 /* communication.json */; };
 		9B8DA1362A4359CB00FAD171 /* AboutUsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B8DA1352A4359CB00FAD171 /* AboutUsViewController.swift */; };
 		9BC266A02A4131FA00613E8D /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9BC2669F2A4131FA00613E8D /* Images.xcassets */; };
@@ -32,11 +31,11 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		9BA100022F00000100000001 /* QuizBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizBrain.swift; sourceTree = "<group>"; };
+		9BA100042F00000100000001 /* QuizViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizViewController.swift; sourceTree = "<group>"; };
 		9B0BCB992A30F5F200248BB2 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		9B0BCBA52A314C3A00248BB2 /* GrammarQuestionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrammarQuestionsViewController.swift; sourceTree = "<group>"; };
-		9B0BCBA92A314F9B00248BB2 /* GrammarQuizBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrammarQuizBrain.swift; sourceTree = "<group>"; };
 		9B3ECE8F2A38FAD80014D9FE /* VocabQuesionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabQuesionViewController.swift; sourceTree = "<group>"; };
-		9B3ECE932A38FCB80014D9FE /* VocabularyQuizBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyQuizBrain.swift; sourceTree = "<group>"; };
 		9B4B32B12A2D22AC005FEDD4 /* Amoozesh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Amoozesh.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9B4B32B42A2D22AC005FEDD4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9B4B32B62A2D22AC005FEDD4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -50,7 +49,6 @@
 		9B51B42D2A43AAC300076E6E /* ContactUsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactUsViewController.swift; sourceTree = "<group>"; };
 		9B51B42F2A43AC3400076E6E /* PrivacyPolicyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyViewController.swift; sourceTree = "<group>"; };
 		9B5652752A3FE24100C6D731 /* CommunicationQuestionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunicationQuestionViewController.swift; sourceTree = "<group>"; };
-		9B5652772A3FE45300C6D731 /* CommunicationQuizBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunicationQuizBrain.swift; sourceTree = "<group>"; };
 		9B5652792A3FE6C500C6D731 /* communication.json */ = {isa = PBXFileReference; explicitFileType = text.json; fileEncoding = 4; path = communication.json; sourceTree = "<group>"; };
 		9B8DA1352A4359CB00FAD171 /* AboutUsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutUsViewController.swift; sourceTree = "<group>"; };
 		9BC2669F2A4131FA00613E8D /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
@@ -69,6 +67,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9BA100052F00000100000001 /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				9BA100022F00000100000001 /* QuizBrain.swift */,
+				9BA100042F00000100000001 /* QuizViewController.swift */,
+			);
+			path = Quiz;
+			sourceTree = "<group>";
+		};
 		9B0BCB982A30F5D500248BB2 /* Home */ = {
 			isa = PBXGroup;
 			children = (
@@ -80,7 +87,6 @@
 		9B0BCBAD2A3150AA00248BB2 /* Grammar */ = {
 			isa = PBXGroup;
 			children = (
-				9B0BCBA92A314F9B00248BB2 /* GrammarQuizBrain.swift */,
 				9B0BCBA52A314C3A00248BB2 /* GrammarQuestionsViewController.swift */,
 				9BE621FB2A3FA979004DE7AC /* grammar.json */,
 			);
@@ -91,7 +97,6 @@
 			isa = PBXGroup;
 			children = (
 				9B3ECE8F2A38FAD80014D9FE /* VocabQuesionViewController.swift */,
-				9B3ECE932A38FCB80014D9FE /* VocabularyQuizBrain.swift */,
 				9BD5A0F02A3F6FC200FAC466 /* vocabulary.json */,
 			);
 			path = Vocabulary;
@@ -132,6 +137,7 @@
 		9B4B32C82A2D5238005FEDD4 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				9BA100052F00000100000001 /* Quiz */,
 				9B5652742A3FE21200C6D731 /* Communication */,
 				9B3ECE8C2A38FA190014D9FE /* Vocabulary */,
 				9B0BCBAD2A3150AA00248BB2 /* Grammar */,
@@ -171,7 +177,6 @@
 			isa = PBXGroup;
 			children = (
 				9B5652752A3FE24100C6D731 /* CommunicationQuestionViewController.swift */,
-				9B5652772A3FE45300C6D731 /* CommunicationQuizBrain.swift */,
 				9B5652792A3FE6C500C6D731 /* communication.json */,
 			);
 			path = Communication;
@@ -261,20 +266,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9BA100012F00000100000001 /* QuizBrain.swift in Sources */,
+				9BA100032F00000100000001 /* QuizViewController.swift in Sources */,
 				9B3ECE902A38FAD80014D9FE /* VocabQuesionViewController.swift in Sources */,
-				9B3ECE942A38FCB80014D9FE /* VocabularyQuizBrain.swift in Sources */,
 				9B4B32D42A2D660E005FEDD4 /* UIView+Extension.swift in Sources */,
 				9B4B32B52A2D22AC005FEDD4 /* AppDelegate.swift in Sources */,
 				9B0BCB9A2A30F5F200248BB2 /* HomeViewController.swift in Sources */,
 				9B51B4302A43AC3400076E6E /* PrivacyPolicyViewController.swift in Sources */,
 				9B0BCBA62A314C3A00248BB2 /* GrammarQuestionsViewController.swift in Sources */,
 				9B4B32B72A2D22AC005FEDD4 /* SceneDelegate.swift in Sources */,
-				9B0BCBAA2A314F9B00248BB2 /* GrammarQuizBrain.swift in Sources */,
 				9B4B32CF2A2D5716005FEDD4 /* OnboardingSlide.swift in Sources */,
 				9B8DA1362A4359CB00FAD171 /* AboutUsViewController.swift in Sources */,
 				9B51B42E2A43AAC300076E6E /* ContactUsViewController.swift in Sources */,
 				9B5652762A3FE24100C6D731 /* CommunicationQuestionViewController.swift in Sources */,
-				9B5652782A3FE45300C6D731 /* CommunicationQuizBrain.swift in Sources */,
 				9B4B32CD2A2D5338005FEDD4 /* OnboardingViewController.swift in Sources */,
 				9B4B32D12A2D5AB7005FEDD4 /* OnboardingCollectionViewCell.swift in Sources */,
 			);

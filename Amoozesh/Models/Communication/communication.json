@@ -166,7 +166,7 @@
         "answers": [
             "He is a chef",
             "I prefer autumn",
-            "I love the winter season",
+            "I love the winter season"
         ],
         "correctAnswer": "I love the winter season"
     },
@@ -229,7 +229,7 @@
         "answers": [
             "She is a musician",
             "I enjoy drinking tea",
-            "I adore elephants",
+            "I adore elephants"
         ],
         "correctAnswer": "I adore elephants"
     },
@@ -805,7 +805,7 @@
         "answers": [
             "I find joy in experimenting with new recipes",
             "She is a chef",
-            "I booked an appiontment"
+            "I booked an appointment"
         ],
         "correctAnswer": "I find joy in experimenting with new recipes"
     },
@@ -832,7 +832,7 @@
         "answers": [
             "I like to go hiking",
             "He is a nature enthusiast",
-            "I don't know are are you talking about"
+            "I don't know what you are talking about"
         ],
         "correctAnswer": "I like to go hiking"
     },
